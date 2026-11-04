@@ -4,8 +4,8 @@ I'm a passionate MERN Stack Web Developer. I am a self-motivated and responsible
 
 Skills: HTML / CSS / ReactJs / Javascript(ES6) / TailwindCss / Daisy Ui / Flowbite / NodeJs / MongoDb / ExpressJs
 
-- 🔭 I’m currently working on Visionary Tech Solution as Front-End Developer 
-- 🌱 I’m currently learning  NodeJS / MongoDB / ExpressJS 
+- 🔭 I’m currently working on Akk Systems as Software Engineer . 
+
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/MahmudulMahi)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/mahmudulmahi/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/MahmudulMahi.SWE)  
 
