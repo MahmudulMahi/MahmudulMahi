@@ -3,7 +3,7 @@
 Results-driven Full Stack Web Developer with 4+ years of professional experience in developing scalable, responsive web applications and enterprise-level ERP solutions. Proficient in JavaScript, TypeScript, React.js, Next.js, Node.js, and Express.js, with hands-on experience in RESTful API integration and database management. Experienced in developing enterprise business modules, including Inventory, Procurement, Sales, HRM, and Reporting. Skilled in reusable component development, state management, authentication, debugging, and performance optimization. Passionate about delivering secure, maintainable, and efficient software solutions that meet business requirements.
 
 
-Skills: HTML5 / CSS3 / JavaScript (ES6+) / TypeScript / React.js / Next.js / Tailwind CSS / Bootstrap / Node.js / Express.js / Redux Toolkit / RTK Query / MongoDB / MySQL / PostgreSQL / REST API / JWT / Git / GitHub / Postman / Docker
+Skills: HTML5 / CSS3 / JavaScript (ES6+) / TypeScript / React.js / Next.js / Tailwind CSS / Bootstrap / Node.js / Express.js / Redux Toolkit / RTK Query / MongoDB / MySQL / PostgreSQL / REST API / JWT / Git / GitHub / Postman / Docker .
 
 
 - 🔭 I’m currently working on Akk Systems as Software Engineer . 
