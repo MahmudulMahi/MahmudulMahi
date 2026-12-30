@@ -1,8 +1,10 @@
 ### Hi there 👋, I'm Md.Mahmudul Islam
-#### I am MERN Stack Web Developer
-I'm a passionate MERN Stack Web Developer. I am a self-motivated and responsible person. I am a mature team worker and adaptable to all challenging situations. I am able to work well both in a team environment as well as using own initiative. I am able to work well under pressure and adhere to strict deadlines. I've been on a continuous learning adventure, exploring new tools and frameworks to enhance my skills.
+#### I am Full Stack Web Developer
+Results-driven Full Stack Web Developer with 4+ years of professional experience in developing scalable, responsive web applications and enterprise-level ERP solutions. Proficient in JavaScript, TypeScript, React.js, Next.js, Node.js, and Express.js, with hands-on experience in RESTful API integration and database management. Experienced in developing enterprise business modules, including Inventory, Procurement, Sales, HRM, and Reporting. Skilled in reusable component development, state management, authentication, debugging, and performance optimization. Passionate about delivering secure, maintainable, and efficient software solutions that meet business requirements.
 
-Skills: HTML / CSS / ReactJs / Javascript(ES6) / TailwindCss / Daisy Ui / Flowbite / NodeJs / MongoDb / ExpressJs
+
+Skills: HTML5 / CSS3 / JavaScript (ES6+) / TypeScript / React.js / Next.js / Tailwind CSS / Bootstrap / Node.js / Express.js / Redux Toolkit / RTK Query / MongoDB / MySQL / PostgreSQL / REST API / JWT / Git / GitHub / Postman / Docker
+
 
 - 🔭 I’m currently working on Akk Systems as Software Engineer . 
 
